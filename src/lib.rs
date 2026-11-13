@@ -12,6 +12,7 @@ mod file_helpers {
 }
 
 /// A Python module implemented in Rust.
+#[allow(clippy::used_underscore_items)]
 #[cfg(not(tarpaulin_include))]
 #[pymodule]
 fn _vanctransit(_py: Python, m: &Bound<'_, PyModule>) -> PyResult<()> {
