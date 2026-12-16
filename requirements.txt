@@ -4,18 +4,18 @@ alabaster==1.0.0
     # via sphinx
 ast-serialize==0.13.1
     # via mypy
-astroid==4.3.4
+astroid==4.4.1
     # via pylint
-babel==2.18.0
+babel==2.19.0
     # via sphinx
 basedpyright==1.40.2
     # via vanctransit (pyproject.toml)
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   pyogrio
     #   pyproj
     #   requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 colorama==0.4.6 ; sys_platform == 'win32'
     # via
@@ -24,7 +24,7 @@ colorama==0.4.6 ; sys_platform == 'win32'
     #   sphinx
 contourpy==1.4.0
     # via matplotlib
-coverage[toml]==7.17.3
+coverage[toml]==7.18.0
     # via
     #   vanctransit (pyproject.toml)
     #   pytest-cov
@@ -36,13 +36,13 @@ docutils==0.22.4
     # via sphinx
 execnet==2.1.2
     # via pytest-xdist
-filelock==4.2.12
+filelock==4.6.1
     # via pytest-mypy
-fonttools==4.68.0
+fonttools==4.69.1
     # via matplotlib
-geopandas==1.2.0
+geopandas==1.2.1
     # via osmnx
-idna==3.20
+idna==3.22
     # via requests
 imagesize==2.0.1
     # via sphinx
@@ -54,7 +54,7 @@ jinja2==3.1.6
     # via sphinx
 kiwisolver==1.5.1
     # via matplotlib
-librt==0.16.0 ; platform_python_implementation != 'PyPy'
+librt==0.17.0 ; platform_python_implementation != 'PyPy'
     # via mypy
 markupsafe==3.0.4
     # via jinja2
@@ -71,6 +71,7 @@ mypy==2.4.1
 mypy-extensions==1.2.0
     # via
     #   isort
+    #   librt
     #   mypy
 networkx==3.7
     # via osmnx
@@ -85,9 +86,9 @@ numpy==2.5.5
     #   pandas
     #   pyogrio
     #   shapely
-osmnx==2.1.2
+osmnx==2.2.0
     # via vanctransit (pyproject.toml)
-packaging==26.3
+packaging==26.4
     # via
     #   geopandas
     #   matplotlib
@@ -95,7 +96,7 @@ packaging==26.3
     #   pytest
     #   sphinx
     #   wheel
-pandas==3.1.1
+pandas==3.1.2
     # via
     #   geopandas
     #   osmnx
@@ -103,33 +104,34 @@ pathspec==1.1.1
     # via mypy
 pillow==13.0.0
     # via matplotlib
-platformdirs==4.14.7
+platformdirs==4.15.1
     # via pylint
 pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
+    #   pytest-xdist
 pygments==2.21.0
     # via
     #   pytest
     #   sphinx
-pylint==4.1.4
+pylint==4.2.0
     # via
     #   vanctransit (pyproject.toml)
     #   pytest-pylint
 pyogrio==0.13.0
     # via geopandas
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
 pyproj==3.8.0
     # via geopandas
 pyqt6==6.12.1
     # via vanctransit (pyproject.toml)
-pyqt6-qt6==6.12.0
+pyqt6-qt6==6.12.1
     # via pyqt6
 pyqt6-sip==13.13.1
     # via pyqt6
-pyrefly==1.5.0
+pyrefly==1.5.3
     # via vanctransit (pyproject.toml)
 pytest==9.0.3
     # via
@@ -158,11 +160,11 @@ pytest-randomly==5.1.0
     # via vanctransit (pyproject.toml)
 pytest-ruff==0.5
     # via vanctransit (pyproject.toml)
-pytest-ty==0.3.0
+pytest-ty==0.4.0
     # via vanctransit (pyproject.toml)
 pytest-vulture==2.2.2
     # via vanctransit (pyproject.toml)
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
     # via vanctransit (pyproject.toml)
 python-dateutil==4.0.0
     # via
@@ -174,7 +176,7 @@ requests==2.34.2
     #   sphinx
 roman-numerals==4.1.0
     # via sphinx
-ruff==0.17.5
+ruff==0.17.7
     # via
     #   vanctransit (pyproject.toml)
     #   pytest-ruff
@@ -184,7 +186,7 @@ shapely==2.2.0
     # via
     #   geopandas
     #   osmnx
-snowballstemmer==3.1.1
+snowballstemmer==3.2.1
     # via sphinx
 sphinx==9.1.1
     # via vanctransit (pyproject.toml)
@@ -200,9 +202,9 @@ sphinxcontrib-qthelp==2.0.0
     # via sphinx
 sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via pylint
-ty==0.0.107
+ty==1.4.0
     # via
     #   vanctransit (pyproject.toml)
     #   pytest-ty
@@ -216,9 +218,9 @@ tzdata==2026.6
     # via
     #   pandas
     #   python-dateutil
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
-uv==0.13.9
+uv==0.13.16
     # via vanctransit (pyproject.toml)
 vulture==2.16
     # via
@@ -226,5 +228,5 @@ vulture==2.16
     #   pytest-vulture
 wheel==0.48.0
     # via vanctransit (pyproject.toml)
-zuban==0.10.2
+zuban==0.11.2
     # via vanctransit (pyproject.toml)
