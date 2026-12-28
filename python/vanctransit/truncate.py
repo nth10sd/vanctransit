@@ -60,10 +60,10 @@ def fast_py_truncate_file_lines(  # vulture: ignore
     :param lines_wanted: Desired number of lines to retain
     """
     with Path(filename).open("r+", encoding="utf-8", errors="surrogateescape") as f:
-        blackhole: Callable[[Iterable[Any]], None]  # type: ignore[explicit-any]  # pyrefly: ignore[explicit-any]  # pyright: ignore[reportExplicitAny]
+        blackhole: Callable[[Iterable[Any]], None]  # mypy: ignore[explicit-any]  # pyrefly: ignore[explicit-any]  # pyright: ignore[reportExplicitAny]
         blackhole = deque(maxlen=0).extend  # pyright: ignore[reportUnknownMemberType,reportUnknownVariableType]
         file_iterator = iter(f.readline, "")
-        blackhole(islice(file_iterator, lines_wanted))  # type: ignore[arg-type]
+        blackhole(islice(file_iterator, lines_wanted))  # mypy: ignore[arg-type]
         _ = f.truncate(f.tell())
 
 
